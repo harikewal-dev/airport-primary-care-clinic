@@ -1,0 +1,2333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Airport Primary Care | Dr. Shashikant A. Daya, MD — Atlanta, GA</title>
+  <meta
+    name="description"
+    content="Airport Primary Care LLC at 3305 Bobby Brown Pkwy, Atlanta, GA 30344. Primary care, annual check-ups, preventive care, USCIS Form I-693 green card immigration exams, chronic condition care, medical weight loss, sleep health, and rapid testing with Dr. Shashikant A. Daya, MD."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Airport Primary Care | Dr. Shashikant A. Daya, MD — Atlanta, GA" />
+  <meta
+    property="og:description"
+    content="Outpatient primary care, preventive care, USCIS Form I-693 green card medical exams, chronic care with in-house labs, medical weight loss, sleep health, and rapid testing in Atlanta, GA."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- JSON-LD Structured Data: MedicalClinic -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Airport Primary Care LLC",
+      "telephone": "+1-404-806-8181",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3305 Bobby Brown Pkwy",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "postalCode": "30344",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      ],
+      "employee": {
+        "@type": "Physician",
+        "name": "Dr. Shashikant A. Daya, MD"
+      },
+      "medicalSpecialty": [
+        "PrimaryCare",
+        "PreventiveMedicine"
+      ],
+      "areaServed": [
+        { "@type": "City", "name": "Atlanta", "addressRegion": "GA" },
+        { "@type": "City", "name": "Hapeville", "addressRegion": "GA" },
+        { "@type": "City", "name": "College Park", "addressRegion": "GA" },
+        { "@type": "City", "name": "Fayetteville", "addressRegion": "GA" }
+      ],
+      "availableService": [
+        { "@type": "MedicalProcedure", "name": "Primary Care and Annual Check-Ups" },
+        { "@type": "MedicalProcedure", "name": "Preventive Care" },
+        { "@type": "MedicalProcedure", "name": "USCIS Immigration Medical Exams (Form I-693)" },
+        { "@type": "MedicalProcedure", "name": "Chronic Condition Care" },
+        { "@type": "MedicalProcedure", "name": "Medical Weight Loss and Sleep Health" },
+        { "@type": "MedicalProcedure", "name": "Rapid Diagnostic Testing" }
+      ]
+    }
+  </script>
+
+  <!-- Plain CSS: 60-30-10-10 Conversion Color System & Responsive Layout -->
+  <style>
+    /* =====================================================================
+       60-30-10-10 CONVERSION COLOR SYSTEM
+       - ~60% Dominant Base: Warm Cream (#FAF7F4) & Soft Sand (#F3ECE4)
+       - ~30% Secondary Brand: Rich Brown (#5C3A28) & Warm Umber (#8C5E46)
+       - ~10% Supporting Accent: Deep Charcoal (#1F2421)
+       - ~10% Conversion Focal (CTAs & Key Actions): Brand Red (#C8232C / #A81C24)
+       ===================================================================== */
+    :root {
+      --bg-dominant: #FAF7F4;       /* 60% base */
+      --bg-sand: #F3ECE4;           /* 60% soft surface */
+      --surface-white: #FFFFFF;
+      --brown-primary: #5C3A28;     /* 30% secondary brand */
+      --brown-secondary: #8C5E46;   /* 30% secondary brand accent */
+      --brown-border: #DECBB8;
+      --charcoal-accent: #1F2421;   /* 10% supporting structural ink */
+      --text-muted: #5A524C;
+      --cta-red: #C8232C;           /* 10% conversion focal point */
+      --cta-red-hover: #A81C24;
+      --cta-red-soft: #FDF2F2;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-card: 0 8px 24px -8px rgba(31, 36, 33, 0.08), 0 2px 6px -1px rgba(31, 36, 33, 0.04);
+      --shadow-dropdown: 0 18px 34px -10px rgba(31, 36, 33, 0.16);
+      --container-max: 1200px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-dominant);
+      color: var(--charcoal-accent);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 16px;
+      padding-right: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -60px;
+      left: 12px;
+      z-index: 100;
+      background: var(--cta-red);
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      transition: top 0.15s ease;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    /* Top Announcement & Booking Strip (30% Brown + 10% Red Focal CTA) */
+    .top-bar {
+      background-color: var(--brown-primary);
+      color: var(--bg-dominant);
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 9px;
+      padding-bottom: 9px;
+    }
+
+    @media (min-width: 860px) {
+      .top-bar-inner {
+        flex-direction: row;
+        font-size: 13px;
+      }
+    }
+
+    .top-bar-info {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 10px;
+      text-align: center;
+    }
+
+    .top-bar-highlight {
+      color: #F7D9C4;
+      font-weight: 700;
+    }
+
+    .top-bar-emergency {
+      color: #FFD6D8;
+      font-weight: 700;
+    }
+
+    .top-bar-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .top-phone-link {
+      font-weight: 700;
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+      padding-bottom: 1px;
+    }
+
+    .top-phone-link:hover {
+      color: #F7D9C4;
+    }
+
+    /* Conversion Focal Button (Strictly 10% Red) */
+    .btn-focal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--cta-red);
+      color: #FFFFFF;
+      font-weight: 700;
+      border: 2px solid var(--cta-red);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .btn-focal:hover {
+      background-color: var(--cta-red-hover);
+      border-color: var(--cta-red-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-focal-sm {
+      padding: 6px 13px;
+      font-size: 12.5px;
+    }
+
+    .btn-focal-lg {
+      padding: 13px 22px;
+      font-size: 14.5px;
+      border-radius: var(--radius-md);
+    }
+
+    .btn-secondary-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--surface-white);
+      color: var(--charcoal-accent);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 13px 20px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--brown-secondary);
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-secondary-outline:hover {
+      background-color: var(--bg-sand);
+      border-color: var(--brown-primary);
+    }
+
+    /* Main Navigation Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(250, 247, 244, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--brown-border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 11px;
+      padding-bottom: 11px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo-frame {
+      height: 48px;
+      min-width: 68px;
+      padding: 4px 8px;
+      border-radius: var(--radius-sm);
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-logo-frame img {
+      max-height: 38px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--charcoal-accent);
+      letter-spacing: -0.015em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    @media (min-width: 640px) {
+      .brand-title {
+        font-size: 17px;
+      }
+    }
+
+    .brand-subtitle {
+      font-size: 11.5px;
+      color: var(--brown-secondary);
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 4px;
+    }
+
+    @media (min-width: 980px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .nav-link,
+    .nav-dropdown-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--charcoal-accent);
+      background: transparent;
+      border: none;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-dropdown-trigger:hover,
+    .nav-link.is-active,
+    .nav-dropdown-trigger.is-active {
+      background-color: var(--bg-sand);
+      color: var(--brown-primary);
+    }
+
+    .dropdown-wrap {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      width: 320px;
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-dropdown);
+      padding: 8px;
+      display: none;
+      z-index: 60;
+    }
+
+    .dropdown-menu.is-open {
+      display: block;
+    }
+
+    .dropdown-item {
+      display: block;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      transition: background-color 0.15s ease;
+    }
+
+    .dropdown-item:hover {
+      background-color: var(--bg-sand);
+    }
+
+    .dropdown-item-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--charcoal-accent);
+    }
+
+    .dropdown-item-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Mobile Menu Button & Drawer */
+    .mobile-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--brown-border);
+      background-color: var(--bg-sand);
+      color: var(--charcoal-accent);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    @media (min-width: 980px) {
+      .mobile-toggle-btn {
+        display: none;
+      }
+    }
+
+    .mobile-drawer {
+      display: none;
+      padding-top: 8px;
+      padding-bottom: 16px;
+      border-top: 1px solid var(--brown-border);
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-nav-link {
+      display: block;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--charcoal-accent);
+      border-radius: var(--radius-sm);
+    }
+
+    .mobile-nav-link:hover {
+      background-color: var(--bg-sand);
+      color: var(--brown-primary);
+    }
+
+    .mobile-group-label {
+      padding: 10px 12px 4px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brown-secondary);
+    }
+
+    /* Hero & Sections */
+    .hero-band {
+      background-color: var(--bg-sand);
+      border-bottom: 1px solid var(--brown-border);
+      padding-top: 36px;
+      padding-bottom: 44px;
+    }
+
+    @media (min-width: 768px) {
+      .hero-band {
+        padding-top: 52px;
+        padding-bottom: 58px;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 40px;
+      }
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      color: var(--brown-primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--cta-red);
+      flex-shrink: 0;
+    }
+
+    .hero-h1 {
+      margin: 14px 0 12px;
+      font-size: 30px;
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--charcoal-accent);
+    }
+
+    @media (min-width: 640px) {
+      .hero-h1 {
+        font-size: 40px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-h1 {
+        font-size: 44px;
+      }
+    }
+
+    .hero-lead {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    @media (min-width: 640px) {
+      .hero-lead {
+        font-size: 17px;
+      }
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .hero-trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 18px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brown-primary);
+    }
+
+    /* Visual Media Cards (Logo, Exterior, Physician) */
+    .media-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .media-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .logo-showcase-box {
+      padding: 18px;
+      background-color: var(--surface-white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .logo-showcase-box img {
+      max-width: 100%;
+      max-height: 112px;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .media-slot-placeholder {
+      padding: 24px 18px;
+      background-color: var(--bg-sand);
+      border: 1px dashed var(--brown-secondary);
+      border-radius: var(--radius-md);
+      text-align: center;
+      width: 100%;
+    }
+
+    .media-slot-label {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brown-primary);
+      background-color: var(--surface-white);
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--brown-border);
+      margin-bottom: 6px;
+    }
+
+    .media-caption {
+      padding: 12px 16px;
+      background-color: var(--surface-white);
+      border-top: 1px solid var(--bg-sand);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 12.5px;
+    }
+
+    /* Images keep their natural aspect ratio (no stretching / squashing / heavy cropping) */
+    .photo-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2486 / 1728; /* native ratio of clinic-building.jpeg */
+      object-fit: cover;
+      object-position: center;
+      background-color: var(--bg-sand);
+    }
+
+    .media-card:has(.photo-img-doctor) {
+      background-color: var(--bg-sand);
+    }
+
+    .photo-img-doctor {
+      display: block;
+      width: 100%;
+      max-width: 400px; /* source is 400x400 — don't upscale past native size (stays sharp) */
+      height: auto;
+      aspect-ratio: 1 / 1; /* native ratio of dr-daya.jpg: full face + shoulders visible */
+      object-fit: cover;
+      object-position: center top;
+      margin: 0 auto;
+      background-color: var(--bg-sand);
+    }
+
+    /* Section Spacing & Headers */
+    .section-pad {
+      padding-top: 48px;
+      padding-bottom: 48px;
+    }
+
+    @media (min-width: 768px) {
+      .section-pad {
+        padding-top: 64px;
+        padding-bottom: 64px;
+      }
+    }
+
+    .section-sand {
+      background-color: var(--bg-sand);
+      border-top: 1px solid var(--brown-border);
+      border-bottom: 1px solid var(--brown-border);
+    }
+
+    .section-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--brown-secondary);
+    }
+
+    .section-title {
+      margin: 6px 0 0;
+      font-size: 24px;
+      line-height: 1.22;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--charcoal-accent);
+    }
+
+    @media (min-width: 640px) {
+      .section-title {
+        font-size: 32px;
+      }
+    }
+
+    /* Cards & Grids */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    @media (min-width: 640px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--brown-secondary);
+    }
+
+    .service-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brown-primary);
+      background-color: var(--bg-sand);
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--brown-border);
+    }
+
+    .service-card h3 {
+      margin: 12px 0 8px;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--charcoal-accent);
+    }
+
+    .service-card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .service-list {
+      margin: 14px 0 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--charcoal-accent);
+    }
+
+    .service-list li {
+      margin-bottom: 5px;
+    }
+
+    .service-card-footer {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--bg-sand);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    .text-link-brown {
+      font-weight: 700;
+      color: var(--brown-primary);
+    }
+
+    .text-link-brown:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .text-link-cta {
+      font-weight: 700;
+      color: var(--cta-red);
+    }
+
+    .text-link-cta:hover {
+      color: var(--cta-red-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Breadcrumbs */
+    .breadcrumbs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      margin-bottom: 20px;
+      color: var(--text-muted);
+    }
+
+    .breadcrumbs a {
+      color: var(--brown-primary);
+      font-weight: 600;
+    }
+
+    .breadcrumbs a:hover {
+      text-decoration: underline;
+    }
+
+    /* Detail & Split Layouts */
+    .detail-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .detail-layout {
+        grid-template-columns: 1.65fr 1fr;
+      }
+    }
+
+    .panel-box {
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .panel-box {
+        padding: 32px;
+      }
+    }
+
+    .two-col-sub {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    @media (min-width: 640px) {
+      .two-col-sub {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .sub-surface {
+      background-color: var(--bg-dominant);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .sub-surface-sand {
+      background-color: var(--bg-sand);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    /* Booking Callout Strip */
+    .booking-strip {
+      margin-top: 32px;
+      background-color: var(--brown-primary);
+      color: var(--bg-dominant);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 860px) {
+      .booking-strip {
+        flex-direction: row;
+        align-items: center;
+        padding: 30px 34px;
+      }
+    }
+
+    /* Areas Grid */
+    .areas-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .areas-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .area-tile {
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      text-align: center;
+    }
+
+    .area-tile strong {
+      display: block;
+      font-size: 14px;
+      color: var(--charcoal-accent);
+    }
+
+    .area-tile span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Contact & Jotform Section */
+    .emergency-note {
+      background-color: var(--cta-red-soft);
+      border: 1px solid rgba(200, 35, 44, 0.28);
+      color: var(--cta-red-hover);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 14px;
+    }
+
+    .directions-box {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--bg-sand);
+    }
+
+    .directions-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    @media (min-width: 540px) {
+      .directions-row {
+        flex-direction: row;
+      }
+    }
+
+    .input-field {
+      flex: 1;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--brown-secondary);
+      background-color: var(--bg-dominant);
+      color: var(--charcoal-accent);
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .jotform-wrapper {
+      margin-top: 14px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--brown-border);
+      background-color: var(--surface-white);
+    }
+
+    /* Policies List */
+    .policy-nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .policy-pill {
+      padding: 8px 14px;
+      border-radius: 999px;
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--brown-primary);
+    }
+
+    .policy-pill:hover {
+      background-color: var(--bg-sand);
+    }
+
+    .policy-card {
+      background-color: var(--surface-white);
+      border: 1px solid var(--brown-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 86px;
+    }
+
+    .policy-card h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--charcoal-accent);
+    }
+
+    .policy-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    /* Footer (10% Deep Charcoal Accent + 30% Brown & 10% Red Accents) */
+    .site-footer {
+      background-color: var(--charcoal-accent);
+      color: var(--bg-dominant);
+      border-top: 4px solid var(--cta-red);
+      margin-top: 56px;
+      padding-top: 44px;
+      padding-bottom: 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    @media (min-width: 640px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr 1fr;
+      }
+    }
+
+    .footer-heading {
+      margin: 0 0 12px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #E5C4A8;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 13.5px;
+    }
+
+    .footer-list li {
+      margin-bottom: 8px;
+    }
+
+    .footer-list a {
+      color: rgba(250, 247, 244, 0.88);
+    }
+
+    .footer-list a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      color: rgba(250, 247, 244, 0.72);
+      text-align: center;
+    }
+
+    @media (min-width: 640px) {
+      .footer-bottom {
+        flex-direction: row;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Clinic Hours, Location & Booking Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-info">
+        <span class="top-bar-highlight">By Appointment Only:</span>
+        <span>Mon–Thu (10:00 AM – 5:00 PM)</span>
+        <span aria-hidden="true">•</span>
+        <span>3305 Bobby Brown Pkwy, Atlanta, GA 30344</span>
+        <span aria-hidden="true">•</span>
+        <span class="top-bar-emergency">Emergency? Call 911.</span>
+      </div>
+      <div class="top-bar-actions">
+        <a href="tel:+14048068181" class="top-phone-link">404-806-8181</a>
+        <a href="#contact" data-route="contact" class="route-link btn-focal btn-focal-sm">
+          Book Appointment
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Editable Logo Slot: Replace SITE_ASSETS.logoSrc in script or src below -->
+      <a href="#home" data-route="home" class="route-link brand-link" aria-label="Airport Primary Care Home">
+        <div class="brand-logo-frame">
+          <img
+            id="header-logo-img"
+            src="logoo.png"
+            alt="Airport Primary Care logo"
+            onerror="this.style.display='none'; document.getElementById('header-logo-fallback').style.display='flex';"
+          />
+          <span id="header-logo-fallback" style="display:none; align-items:center; gap:6px; font-weight:800; font-size:13px; color:#5C3A28;">
+            <span style="background:#C8232C; color:#fff; width:22px; height:22px; border-radius:5px; display:inline-flex; align-items:center; justify-content:center;">+</span>
+            <span>APC</span>
+          </span>
+        </div>
+        <div style="min-width:0;">
+          <div class="brand-title">Airport Primary Care</div>
+          <div class="brand-subtitle">Dr. Shashikant A. Daya, MD • Atlanta, GA 30344</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" data-route="home" class="route-link nav-link" data-nav-route="home">Home</a>
+
+        <div class="dropdown-wrap" id="services-dropdown-wrap">
+          <button
+            type="button"
+            id="services-dropdown-btn"
+            class="nav-dropdown-trigger"
+            aria-expanded="false"
+            aria-haspopup="true"
+            aria-controls="services-dropdown-menu"
+          >
+            <span>Services</span>
+            <span aria-hidden="true" style="font-size:11px;">▾</span>
+          </button>
+          <div id="services-dropdown-menu" class="dropdown-menu" role="menu" aria-labelledby="services-dropdown-btn">
+            <a href="#primary-care" data-route="primary-care" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Primary Care &amp; Annual Check-Ups</div>
+              <div class="dropdown-item-desc">Wellness exams, school/college/sports physicals, vaccines</div>
+            </a>
+            <a href="#preventive-care" data-route="preventive-care" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Preventive Care</div>
+              <div class="dropdown-item-desc">Routine preventive screenings &amp; wellness visits</div>
+            </a>
+            <a href="#immigration-exams" data-route="immigration-exams" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Green Card &amp; Immigration Exams (Form I-693)</div>
+              <div class="dropdown-item-desc">USCIS medical exams, in-house labs, TB &amp; sealed envelope</div>
+            </a>
+            <a href="#chronic-care" data-route="chronic-care" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Chronic Condition Care</div>
+              <div class="dropdown-item-desc">Diabetes, blood pressure, thyroid &amp; in-house labs</div>
+            </a>
+            <a href="#weight-sleep" data-route="weight-sleep" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Medical Weight Loss &amp; Sleep Health</div>
+              <div class="dropdown-item-desc">Weight guidance, sleep apnea &amp; fatigue evaluations</div>
+            </a>
+            <a href="#rapid-testing" data-route="rapid-testing" role="menuitem" class="route-link dropdown-item">
+              <div class="dropdown-item-title">Rapid Diagnostic Testing</div>
+              <div class="dropdown-item-desc">Rapid strep, flu, COVID-19 &amp; UTI testing</div>
+            </a>
+          </div>
+        </div>
+
+        <a href="#dr-daya" data-route="dr-daya" class="route-link nav-link" data-nav-route="dr-daya">Dr. Daya</a>
+        <a href="#contact" data-route="contact" class="route-link nav-link" data-nav-route="contact">Contact Us</a>
+        <!-- <a href="#policies" data-route="policies" class="route-link nav-link" data-nav-route="policies">Policies</a> -->
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="mobile-toggle-btn"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        Menu ☰
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="container mobile-drawer">
+      <a href="#home" data-route="home" class="route-link mobile-nav-link">Home</a>
+      <div class="mobile-group-label">Dedicated Services</div>
+      <a href="#primary-care" data-route="primary-care" class="route-link mobile-nav-link">Primary Care &amp; Annual Check-Ups</a>
+      <a href="#preventive-care" data-route="preventive-care" class="route-link mobile-nav-link">Preventive Care</a>
+      <a href="#immigration-exams" data-route="immigration-exams" class="route-link mobile-nav-link">Green Card &amp; Immigration Exams (Form I-693)</a>
+      <a href="#chronic-care" data-route="chronic-care" class="route-link mobile-nav-link">Chronic Condition Care</a>
+      <a href="#weight-sleep" data-route="weight-sleep" class="route-link mobile-nav-link">Medical Weight Loss &amp; Sleep Health</a>
+      <a href="#rapid-testing" data-route="rapid-testing" class="route-link mobile-nav-link">Rapid Diagnostic Testing</a>
+      <a href="#dr-daya" data-route="dr-daya" class="route-link mobile-nav-link">Dr. Daya</a>
+      <a href="#contact" data-route="contact" class="route-link mobile-nav-link">Contact Us</a>
+      <a href="#policies" data-route="policies" class="route-link mobile-nav-link">Policies</a>
+    </div>
+  </header>
+
+  <!-- Dynamic View Container -->
+  <main id="main-content">
+    <div id="view-root"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">Airport Primary Care LLC</h2>
+          <p style="margin:0 0 10px; font-size:13.5px; color:rgba(250,247,244,0.85);">
+            Outpatient primary care, preventive care, USCIS Form I-693 green card immigration medical exams, chronic care with in-house labs, medical weight loss, sleep health, and rapid testing in Atlanta, GA.
+          </p>
+          <p style="margin:0; font-size:12.5px; color:#E5C4A8;">
+            3305 Bobby Brown Pkwy, Atlanta, GA 30344<br />
+            Phone: <a href="tel:+14048068181" style="color:#FFFFFF; font-weight:700; text-decoration:underline;">404-806-8181</a><br />
+            Mon–Thu: 10:00 AM – 5:00 PM (By Appointment Only)
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-list">
+            <li><a href="#primary-care" data-route="primary-care" class="route-link">Primary Care &amp; Annual Check-Ups</a></li>
+            <li><a href="#preventive-care" data-route="preventive-care" class="route-link">Preventive Care</a></li>
+            <li><a href="#immigration-exams" data-route="immigration-exams" class="route-link">Green Card &amp; Immigration Exams (Form I-693)</a></li>
+            <li><a href="#chronic-care" data-route="chronic-care" class="route-link">Chronic Condition Care</a></li>
+            <li><a href="#weight-sleep" data-route="weight-sleep" class="route-link">Medical Weight Loss &amp; Sleep Health</a></li>
+            <li><a href="#rapid-testing" data-route="rapid-testing" class="route-link">Rapid Diagnostic Testing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Clinic &amp; Contact</h2>
+          <ul class="footer-list">
+            <li><a href="#home" data-route="home" class="route-link">Home Overview</a></li>
+            <li><a href="#dr-daya" data-route="dr-daya" class="route-link">Dr. Shashikant A. Daya, MD</a></li>
+            <li><a href="#contact" data-route="contact" class="route-link">Contact Us &amp; Appointment Form</a></li>
+            <li><a href="#home" data-route="home" data-scroll-target="areas-section" class="route-link">Atlanta &amp; Surrounding Areas</a></li>
+          </ul>
+          <p style="margin:12px 0 0; font-size:12px; font-weight:700; color:#FFD6D8;">
+            Medical Emergency? Call 911 immediately.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">US Policies &amp; Notices</h2>
+          <ul class="footer-list">
+            <li><a href="#policies" data-route="policies" data-scroll-target="policy-privacy" class="route-link">Website Privacy Policy</a></li>
+            <li><a href="#policies" data-route="policies" data-scroll-target="policy-hipaa" class="route-link">HIPAA Notice of Privacy Practices</a></li>
+            <li><a href="#policies" data-route="policies" data-scroll-target="policy-terms" class="route-link">Terms of Use &amp; Medical Disclaimer</a></li>
+            <li><a href="#policies" data-route="policies" data-scroll-target="policy-nondiscrimination" class="route-link">Non-Discrimination &amp; Accessibility</a></li>
+            <li><a href="#policies" data-route="policies" data-scroll-target="policy-appointments" class="route-link">Appointment &amp; Cancellation Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="copyright-year">2026</span> Airport Primary Care LLC. All rights reserved.</span><p class="footer-credit">
+  Design and managed by
+  <a href="https://www.medicalofficeforce.com/digital-marketing-solutions/" target="_blank" rel="noopener noreferrer">
+    Medical Office Force
+  </a>
+</p>
+        <span>3305 Bobby Brown Pkwy, Atlanta, GA 30344 • United States</span>
+      </div>
+	  
+	  
+    </div>
+  </footer>
+
+  <!-- Plain JavaScript: Easily Editable Asset/Link Config, View Router & Jotform Embed Handler -->
+  <script>
+    (function () {
+      /* =====================================================================
+         EASILY EDITABLE CLINIC ASSETS & LINKS
+         Update the paths/URLs below whenever you upload images or external links.
+         ===================================================================== */
+      const CLINIC_CONFIG = {
+        clinicName: 'Airport Primary Care LLC',
+        physicianName: 'Dr. Shashikant A. Daya, MD',
+        streetAddress: '3305 Bobby Brown Pkwy, Atlanta, GA 30344',
+        phoneDisplay: '404-806-8181',
+        phoneHref: 'tel:+14048068181',
+        hoursLabel: 'By Appointment Only: Mon–Thu (10:00 AM – 5:00 PM)',
+        sameDayNote: 'Same-day appointments available when open slots remain.',
+
+        // Easily editable image paths (place files in your Vercel project folder or use full URLs)
+        logoSrc: 'logo.png',
+        logoAlt: 'Airport Primary Care logo',
+        doctorImgSrc: 'dr-daya.jpg',
+        doctorImgAlt: 'Dr. Shashikant A. Daya, MD at Airport Primary Care in Atlanta, GA',
+        buildingImgSrc: 'clinic-building.jpeg',
+        buildingImgAlt: 'Airport Primary Care clinic building in Atlanta, GA',
+
+        // Easily editable external links
+        googleMapsSearchUrl: 'https://www.google.com/maps/place/Airport+Primary+Care:+Shashikant+Daya,+MD/@33.6652855,-84.4311301,17z/data=!3m1!4b1!4m6!3m5!1s0x88f4fd50f63b41bd:0xf366558d59cbd9a6!8m2!3d33.6652811!4d-84.4285498!16s%2Fg%2F1tgpc34_?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
+        jotformUrl: 'https://form.jotform.com/263281327833055'
+      };
+
+      // Sync header logo src with CLINIC_CONFIG.logoSrc
+      const headerLogoImg = document.getElementById('header-logo-img');
+      if (headerLogoImg && CLINIC_CONFIG.logoSrc) {
+        headerLogoImg.src = CLINIC_CONFIG.logoSrc;
+        headerLogoImg.alt = CLINIC_CONFIG.logoAlt;
+      }
+
+      const yearSpan = document.getElementById('copyright-year');
+      if (yearSpan) {
+        yearSpan.textContent = String(new Date().getFullYear());
+      }
+
+      // Reusable Editable Media Slot Renderers
+      function renderEditableLogoSlot() {
+        return `
+          <div class="media-card logo-showcase-box">
+            <img
+              src="${CLINIC_CONFIG.logoSrc}"
+              alt="${CLINIC_CONFIG.logoAlt}"
+              onerror="this.style.display='none'; document.getElementById('slot-logo-note').style.display='block';"
+            />
+            <div id="slot-logo-note" class="media-slot-placeholder" style="display:none;">
+              <span class="media-slot-label">Editable Logo Slot</span>
+              <div style="font-weight:800; font-size:15px; color:#1F2421;">AIRPORT <span style="color:#C8232C;">PRIMARY CARE</span></div>
+              <div style="font-size:12px; color:#5A524C; margin-top:4px;">Set <code>CLINIC_CONFIG.logoSrc</code> (currently <code>${CLINIC_CONFIG.logoSrc}</code>)</div>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderEditableBuildingSlot() {
+        return `
+          <figure class="media-card" style="margin:0;">
+            <img
+              src="${CLINIC_CONFIG.buildingImgSrc}"
+              alt="${CLINIC_CONFIG.buildingImgAlt}"
+              class="photo-img"
+              onerror="this.style.display='none'; document.getElementById('slot-building-note').style.display='block';"
+            />
+            <div id="slot-building-note" class="media-slot-placeholder" style="display:none; margin:14px;">
+              <span class="media-slot-label">Editable Clinic Building Slot</span>
+              <div style="font-weight:700; font-size:14px; color:#1F2421;">${CLINIC_CONFIG.streetAddress}</div>
+              <div style="font-size:12px; color:#5A524C; margin-top:4px;">Set <code>CLINIC_CONFIG.buildingImgSrc</code> (currently <code>${CLINIC_CONFIG.buildingImgSrc}</code>)</div>
+            </div>
+            <figcaption class="media-caption">
+              <span><strong>Clinic:</strong> ${CLINIC_CONFIG.streetAddress}</span>
+              <a href="${CLINIC_CONFIG.googleMapsSearchUrl}" target="_blank" rel="noopener noreferrer" class="text-link-brown">Map Link ↗</a>
+            </figcaption>
+          </figure>
+        `;
+      }
+
+      function renderEditableDoctorSlot() {
+        return `
+          <figure class="media-card" style="margin:0;">
+            <img
+              src="${CLINIC_CONFIG.doctorImgSrc}"
+              alt="${CLINIC_CONFIG.doctorImgAlt}"
+              class="photo-img-doctor"
+              onerror="this.style.display='none'; document.getElementById('slot-doctor-note').style.display='block';"
+            />
+            <div id="slot-doctor-note" class="media-slot-placeholder" style="display:none; margin:14px;">
+              <span class="media-slot-label">Editable Physician Photo Slot</span>
+              <div style="font-weight:700; font-size:14px; color:#1F2421;">${CLINIC_CONFIG.physicianName}</div>
+              <div style="font-size:12px; color:#5A524C; margin-top:4px;">Set <code>CLINIC_CONFIG.doctorImgSrc</code> (currently <code>${CLINIC_CONFIG.doctorImgSrc}</code>)</div>
+            </div>
+            <figcaption class="media-caption">
+              <span><strong>${CLINIC_CONFIG.physicianName}</strong></span>
+              <span style="color:#5A524C;">${CLINIC_CONFIG.phoneDisplay}</span>
+            </figcaption>
+          </figure>
+        `;
+      }
+
+      // Services Catalog (Cross-linked across dedicated pages & home)
+      const SERVICES = [
+        {
+          route: 'primary-care',
+          title: 'Primary Care & Annual Check-Ups',
+          badge: 'Primary Care',
+          shortDesc: 'Wellness exams, school/college/sports physicals, flu shots & adult vaccinations, and screenings for teens and adults.',
+          bullets: [
+            'Wellness exams and annual check-ups',
+            'School, college, and sports physicals',
+            'Flu shots and adult vaccinations',
+            'Preventive screenings for teens and adults',
+          ],
+        },
+        {
+          route: 'preventive-care',
+          title: 'Preventive Care',
+          badge: 'Preventive Care',
+          shortDesc: 'Routine preventive screenings, check-ups, and ongoing wellness care in Atlanta, GA.',
+          bullets: [
+            'Preventive health check-ups and screenings',
+            'Baseline wellness and risk review',
+            'Vaccination review and updates',
+            'Coordinated follow-up within primary care',
+          ],
+        },
+        {
+          route: 'immigration-exams',
+          title: 'Green Card & Immigration Exams (Form I-693)',
+          badge: 'USCIS Form I-693',
+          shortDesc: 'USCIS immigration medical exams with in-house lab work, TB screening, vaccination review, and sealed USCIS envelope.',
+          bullets: [
+            'Green card / USCIS Form I-693 immigration medical exams',
+            'In-house lab work and TB screening',
+            'Vaccination record review',
+            'Completed sealed USCIS envelope ready for filing',
+          ],
+        },
+        {
+          route: 'chronic-care',
+          title: 'Chronic Condition Care',
+          badge: 'Chronic Care & Labs',
+          shortDesc: 'Diabetes care, high blood pressure, and thyroid conditions with in-house A1C, cholesterol, and kidney labs.',
+          bullets: [
+            'Diabetes care, high blood pressure, and thyroid conditions',
+            'In-house A1C, cholesterol, and kidney labs',
+            'Medication reviews and refill coordination',
+            'Scheduled visits for ongoing management',
+          ],
+        },
+        {
+          route: 'weight-sleep',
+          title: 'Medical Weight Loss & Sleep Health',
+          badge: 'Weight & Sleep',
+          shortDesc: 'Medical weight loss support alongside sleep apnea and fatigue evaluations.',
+          bullets: [
+            'Medical weight loss guidance and follow-ups',
+            'Sleep apnea evaluations',
+            'Fatigue and daytime sleepiness evaluations',
+            'Review of relevant lab panels and history',
+          ],
+        },
+        {
+          route: 'rapid-testing',
+          title: 'Rapid Diagnostic Testing',
+          badge: 'Rapid Testing',
+          shortDesc: 'Timely rapid strep, flu, COVID-19, and UTI testing during scheduled or same-day visits.',
+          bullets: [
+            'Rapid strep testing',
+            'Rapid flu testing',
+            'Rapid COVID-19 testing',
+            'UTI testing',
+          ],
+        },
+      ];
+
+      function renderBreadcrumbs(steps) {
+        const html = steps
+          .map((step, idx) => {
+            if (idx === steps.length - 1) {
+              return `<span style="font-weight:700; color:#1F2421;">${step.label}</span>`;
+            }
+            return `<a href="#${step.route}" data-route="${step.route}" class="route-link">${step.label}</a><span aria-hidden="true">/</span>`;
+          })
+          .join(' ');
+        return `<nav aria-label="Breadcrumb" class="breadcrumbs">${html}</nav>`;
+      }
+
+      function renderBookingStrip(serviceName) {
+        return `
+          <div class="booking-strip">
+            <div style="max-width:680px;">
+              <div style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:#F7D9C4;">
+                ${CLINIC_CONFIG.hoursLabel}
+              </div>
+              <h2 style="margin:6px 0; font-size:22px; font-weight:800; color:#FFFFFF;">
+                Schedule ${serviceName} in Atlanta, GA
+              </h2>
+              <p style="margin:0; font-size:14px; color:rgba(250,247,244,0.88);">
+                ${CLINIC_CONFIG.streetAddress}. ${CLINIC_CONFIG.sameDayNote} Call <a href="${CLINIC_CONFIG.phoneHref}" style="color:#FFFFFF; font-weight:700; text-decoration:underline;">${CLINIC_CONFIG.phoneDisplay}</a> or complete the appointment form.
+              </p>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; flex-shrink:0;">
+              <a href="#contact" data-route="contact" class="route-link btn-focal btn-focal-lg">
+                Book Appointment
+              </a>
+              <a href="${CLINIC_CONFIG.phoneHref}" class="btn-secondary-outline">
+                Call ${CLINIC_CONFIG.phoneDisplay}
+              </a>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderRelatedServices(currentRoute) {
+        const related = SERVICES.filter((s) => s.route !== currentRoute).slice(0, 3);
+        return `
+          <section class="section-pad" style="padding-bottom:12px;" aria-label="Related Services">
+            <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:12px;">
+              <div>
+                <div class="section-kicker">Continue Exploring</div>
+                <h2 class="section-title">Related Clinic Services</h2>
+              </div>
+              <a href="#home" data-route="home" class="route-link text-link-brown">All Services →</a>
+            </div>
+            <div class="services-grid">
+              ${related
+                .map(
+                  (item) => `
+                <article class="service-card">
+                  <div>
+                    <span class="service-tag">${item.badge}</span>
+                    <h3>${item.title}</h3>
+                    <p>${item.shortDesc}</p>
+                  </div>
+                  <div class="service-card-footer">
+                    <a href="#${item.route}" data-route="${item.route}" class="route-link text-link-brown">
+                      View Page →
+                    </a>
+                    <a href="#contact" data-route="contact" class="route-link text-link-cta">
+                      Book Visit
+                    </a>
+                  </div>
+                </article>
+              `
+                )
+                .join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      function renderServicePage(config) {
+        return `
+          <div class="container section-pad">
+            ${renderBreadcrumbs([
+              { label: 'Home', route: 'home' },
+              { label: 'Services', route: 'home' },
+              { label: config.breadcrumb, route: config.route },
+            ])}
+
+            <div class="detail-layout">
+              <article class="panel-box">
+                <span class="service-tag">${config.badge}</span>
+                <h1 class="hero-h1" style="margin-top:12px;">${config.h1}</h1>
+                <p class="hero-lead">${config.intro}</p>
+
+                <div class="two-col-sub">
+                  <div class="sub-surface">
+                    <h2 style="margin:0 0 10px; font-size:17px; font-weight:800;">${config.leftHeading}</h2>
+                    <ul class="service-list" style="margin-top:0;">
+                      ${config.leftItems.map((i) => `<li>${i}</li>`).join('')}
+                    </ul>
+                  </div>
+                  <div class="sub-surface-sand">
+                    <h2 style="margin:0 0 10px; font-size:17px; font-weight:800;">${config.rightHeading}</h2>
+                    <ul class="service-list" style="margin-top:0;">
+                      ${config.rightItems.map((i) => `<li>${i}</li>`).join('')}
+                    </ul>
+                  </div>
+                </div>
+
+                <div style="margin-top:22px; padding-top:18px; border-top:1px solid var(--bg-sand); display:flex; flex-wrap:wrap; gap:10px;">
+                  ${config.crossLinks
+                    .map(
+                      (lnk) => `
+                    <a href="#${lnk.route}" data-route="${lnk.route}" class="route-link btn-secondary-outline" style="padding:9px 14px; font-size:13px;">
+                      ${lnk.label} →
+                    </a>
+                  `
+                    )
+                    .join('')}
+                </div>
+              </article>
+
+              <aside class="media-stack">
+                <div class="panel-box" style="padding:22px;">
+                  <div class="section-kicker">Appointment &amp; Location</div>
+                  <h2 style="margin:6px 0 10px; font-size:18px; font-weight:800;">${CLINIC_CONFIG.clinicName}</h2>
+                  <p style="margin:0 0 12px; font-size:13.5px; color:var(--text-muted);">
+                    ${CLINIC_CONFIG.physicianName}<br />
+                    ${CLINIC_CONFIG.streetAddress}
+                  </p>
+                  <p style="margin:0 0 14px; font-size:13px; color:var(--charcoal-accent);">
+                    <strong>Hours:</strong> ${CLINIC_CONFIG.hoursLabel}<br />
+                    <strong>Phone:</strong> <a href="${CLINIC_CONFIG.phoneHref}" class="text-link-cta">${CLINIC_CONFIG.phoneDisplay}</a>
+                  </p>
+                  <a href="#contact" data-route="contact" class="route-link btn-focal btn-focal-lg" style="width:100%;">
+                    Request Appointment
+                  </a>
+                </div>
+                ${renderEditableDoctorSlot()}
+              </aside>
+            </div>
+
+            ${renderBookingStrip(config.breadcrumb)}
+            ${renderRelatedServices(config.route)}
+          </div>
+        `;
+      }
+
+      // Views Registry
+      const VIEWS = {
+        home: () => `
+          <section class="hero-band">
+            <div class="container hero-grid">
+              <div>
+                <div class="eyebrow-pill">
+                  <span class="eyebrow-dot" aria-hidden="true"></span>
+                  <span>Atlanta, GA 30344 • ${CLINIC_CONFIG.hoursLabel}</span>
+                </div>
+                <h1 class="hero-h1">
+                  Primary Care &amp; Preventive Care in <span style="color:var(--brown-primary);">Atlanta, GA</span>
+                </h1>
+                <p class="hero-lead">
+                  Airport Primary Care LLC — led by <strong>Dr. Shashikant A. Daya, MD</strong> — provides primary care and annual check-ups, preventive care, USCIS Form I-693 green card immigration medical exams, chronic condition care with in-house labs, medical weight loss and sleep health evaluations, rapid diagnostic testing, and same-day appointments.
+                </p>
+                <div class="hero-cta-row">
+                  <a href="#contact" data-route="contact" class="route-link btn-focal btn-focal-lg">
+                    Book an Appointment
+                  </a>
+                  <a href="#immigration-exams" data-route="immigration-exams" class="route-link btn-secondary-outline">
+                    USCIS Form I-693 Exams →
+                  </a>
+                </div>
+                <div class="hero-trust-row">
+                  <span>✓ Same-Day Appointments</span>
+                  <span>✓ In-House Lab Work</span>
+                  <span>✓ ${CLINIC_CONFIG.streetAddress}</span>
+                </div>
+              </div>
+
+              <div class="media-stack">
+                ${renderEditableLogoSlot()}
+                ${renderEditableBuildingSlot()}
+              </div>
+            </div>
+          </section>
+
+          <section class="section-pad" aria-labelledby="services-heading">
+            <div class="container">
+              <div class="section-kicker">Dedicated Service Pages</div>
+              <h2 id="services-heading" class="section-title">Outpatient Medical Services in Atlanta</h2>
+              <div class="services-grid">
+                ${SERVICES.map(
+                  (svc) => `
+                  <article class="service-card">
+                    <div>
+                      <span class="service-tag">${svc.badge}</span>
+                      <h3>${svc.title}</h3>
+                      <p>${svc.shortDesc}</p>
+                      <ul class="service-list">
+                        ${svc.bullets.map((b) => `<li>${b}</li>`).join('')}
+                      </ul>
+                    </div>
+                    <div class="service-card-footer">
+                      <a href="#${svc.route}" data-route="${svc.route}" class="route-link text-link-brown">
+                        Explore Service →
+                      </a>
+                      <a href="#contact" data-route="contact" class="route-link text-link-cta">
+                        Book Visit
+                      </a>
+                    </div>
+                  </article>
+                `
+                ).join('')}
+              </div>
+            </div>
+          </section>
+
+          <section class="section-pad section-sand" aria-labelledby="physician-strip-heading">
+            <div class="container hero-grid">
+              <div>
+                ${renderEditableDoctorSlot()}
+              </div>
+              <div>
+                <div class="section-kicker">Physician &amp; Practice</div>
+                <h2 id="physician-strip-heading" class="section-title">Care Led by Dr. Shashikant A. Daya, MD</h2>
+                <p class="hero-lead" style="margin-top:12px;">
+                  Patients at Airport Primary Care LLC receive personalized evaluations, in-house laboratory work (including A1C, cholesterol, kidney labs, and immigration testing), and clear care plans across routine check-ups, preventive care, chronic conditions, medical weight loss, sleep health, rapid testing, and USCIS Form I-693 exams.
+                </p>
+                <div class="hero-cta-row">
+                  <a href="#dr-daya" data-route="dr-daya" class="route-link btn-focal btn-focal-lg">
+                    Meet Dr. Daya
+                  </a>
+                  <a href="#contact" data-route="contact" class="route-link btn-secondary-outline">
+                    Contact Us &amp; Form
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="areas-section" class="section-pad" aria-labelledby="areas-heading">
+            <div class="container detail-layout">
+              <div>
+                <div class="section-kicker">Clinic Location</div>
+                <h2 id="areas-heading" class="section-title">Serving Atlanta &amp; Nearby Communities</h2>
+                <p class="hero-lead" style="margin-top:10px;">
+                  Located at <strong>${CLINIC_CONFIG.streetAddress}</strong>. ${CLINIC_CONFIG.hoursLabel}. ${CLINIC_CONFIG.sameDayNote}
+                </p>
+                <div class="areas-grid">
+                  <div class="area-tile"><strong>Atlanta, GA</strong><span>30344</span></div>
+                  <div class="area-tile"><strong>Hapeville, GA</strong><span>30354</span></div>
+                  <div class="area-tile"><strong>College Park, GA</strong><span>Nearby Area</span></div>
+                  <div class="area-tile"><strong>Fayetteville, GA</strong><span>Nearby Area</span></div>
+                </div>
+              </div>
+
+              <div class="panel-box" style="padding:24px;">
+                <div class="section-kicker">Governance &amp; Compliance</div>
+                <h3 style="margin:6px 0 10px; font-size:18px; font-weight:800;">United States Clinic Policies</h3>
+                <ul class="service-list" style="list-style:none; padding-left:0; margin-top:10px;">
+                  <li style="margin-bottom:8px;"><a href="#policies" data-route="policies" data-scroll-target="policy-privacy" class="route-link text-link-brown">→ Website Privacy Policy</a></li>
+                  <li style="margin-bottom:8px;"><a href="#policies" data-route="policies" data-scroll-target="policy-hipaa" class="route-link text-link-brown">→ HIPAA Notice of Privacy Practices</a></li>
+                  <li style="margin-bottom:8px;"><a href="#policies" data-route="policies" data-scroll-target="policy-terms" class="route-link text-link-brown">→ Terms of Use &amp; Medical Disclaimer</a></li>
+                  <li style="margin-bottom:8px;"><a href="#policies" data-route="policies" data-scroll-target="policy-nondiscrimination" class="route-link text-link-brown">→ Non-Discrimination &amp; Accessibility</a></li>
+                  <li><a href="#policies" data-route="policies" data-scroll-target="policy-appointments" class="route-link text-link-brown">→ Appointment &amp; Cancellation Policy</a></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        `,
+
+        'primary-care': () =>
+          renderServicePage({
+            route: 'primary-care',
+            breadcrumb: 'Primary Care & Annual Check-Ups',
+            badge: 'Primary Care',
+            h1: 'Primary Care & Annual Check-Ups in Atlanta, GA',
+            intro:
+              'Airport Primary Care LLC offers routine primary care and annual check-ups for teens and adults at 3305 Bobby Brown Pkwy, Atlanta, GA 30344 with Dr. Shashikant A. Daya, MD.',
+            leftHeading: 'Services Included',
+            leftItems: [
+              'Wellness exams and annual check-ups',
+              'School, college, and sports physicals',
+              'Flu shots and adult vaccinations',
+              'Preventive screenings for teens and adults',
+            ],
+            rightHeading: 'Scheduling & Visits',
+            rightItems: [
+              'By appointment Monday–Thursday (10:00 AM – 5:00 PM)',
+              'Same-day appointments when open slots remain',
+              'Bring medication list, vaccination records & ID',
+              'Call 911 for medical emergencies',
+            ],
+            crossLinks: [
+              { route: 'preventive-care', label: 'Preventive Care' },
+              { route: 'chronic-care', label: 'Chronic Condition Care' },
+              { route: 'rapid-testing', label: 'Rapid Testing' },
+            ],
+          }),
+
+        'preventive-care': () =>
+          renderServicePage({
+            route: 'preventive-care',
+            breadcrumb: 'Preventive Care',
+            badge: 'Preventive Care',
+            h1: 'Preventive Care in Atlanta, GA',
+            intro:
+              'Preventive care at Airport Primary Care supports early screening, routine check-ups, and proactive health maintenance for patients in Atlanta and nearby communities.',
+            leftHeading: 'Preventive Care Scope',
+            leftItems: [
+              'Routine preventive screenings and check-ups',
+              'Health history and baseline wellness review',
+              'Vaccination review and updates',
+              'Coordinated laboratory follow-up when needed',
+            ],
+            rightHeading: 'What to Expect',
+            rightItems: [
+              'Scheduled appointments Mon–Thu, 10:00 AM – 5:00 PM',
+              'Same-day openings checked upon request',
+              'Clear guidance on routine screening intervals',
+              'Seamless continuity with primary care',
+            ],
+            crossLinks: [
+              { route: 'primary-care', label: 'Primary Care & Annual Check-Ups' },
+              { route: 'chronic-care', label: 'Chronic Condition Care' },
+              { route: 'contact', label: 'Book Preventive Visit' },
+            ],
+          }),
+
+        'immigration-exams': () =>
+          renderServicePage({
+            route: 'immigration-exams',
+            breadcrumb: 'Green Card & Immigration Exams (Form I-693)',
+            badge: 'USCIS Form I-693',
+            h1: 'Green Card & USCIS Immigration Medical Exams (Form I-693)',
+            intro:
+              'Airport Primary Care conducts USCIS immigration medical examinations (Form I-693) for green card applicants in Atlanta, GA, including in-house lab work, TB screening, vaccination review, and a sealed USCIS envelope.',
+            leftHeading: 'Form I-693 Exam Includes',
+            leftItems: [
+              'USCIS immigration medical exam (Form I-693 / green card)',
+              'In-house lab work and TB screening',
+              'Vaccination record review and updates',
+              'Sealed USCIS envelope prepared for submission',
+            ],
+            rightHeading: 'Preparation Checklist',
+            rightItems: [
+              'Government-issued photo ID',
+              'Existing vaccination or immunization records',
+              'Current medications and health history details',
+              'Appointment required: Mon–Thu, 10:00 AM – 5:00 PM',
+            ],
+            crossLinks: [
+              { route: 'primary-care', label: 'Primary Care & Annual Check-Ups' },
+              { route: 'contact', label: 'Request Form I-693 Appointment' },
+              { route: 'policies', label: 'Privacy & HIPAA Notice' },
+            ],
+          }),
+
+        'chronic-care': () =>
+          renderServicePage({
+            route: 'chronic-care',
+            breadcrumb: 'Chronic Condition Care',
+            badge: 'Chronic Care & Labs',
+            h1: 'Chronic Condition Care & In-House Labs in Atlanta, GA',
+            intro:
+              'Ongoing care for diabetes, high blood pressure, and thyroid conditions at Airport Primary Care includes in-house A1C, cholesterol, and kidney labs alongside medication reviews and refill coordination.',
+            leftHeading: 'Conditions & Lab Testing',
+            leftItems: [
+              'Diabetes care, high blood pressure, and thyroid conditions',
+              'In-house A1C, cholesterol, and kidney labs',
+              'Medication reviews and refill coordination',
+              'Consistent follow-up visits',
+            ],
+            rightHeading: 'Visit Workflow',
+            rightItems: [
+              'Appointments Mon–Thu, 10:00 AM – 5:00 PM',
+              'Bring home blood sugar or blood pressure logs if kept',
+              'Medication reconciliation and refill planning',
+              'Same-day slots when available',
+            ],
+            crossLinks: [
+              { route: 'preventive-care', label: 'Preventive Care' },
+              { route: 'weight-sleep', label: 'Medical Weight Loss & Sleep Health' },
+              { route: 'contact', label: 'Schedule Chronic Care Visit' },
+            ],
+          }),
+
+        'weight-sleep': () =>
+          renderServicePage({
+            route: 'weight-sleep',
+            breadcrumb: 'Medical Weight Loss & Sleep Health',
+            badge: 'Weight & Sleep',
+            h1: 'Medical Weight Loss & Sleep Health in Atlanta, GA',
+            intro:
+              'Airport Primary Care provides medical weight loss guidance along with evaluations for sleep apnea and fatigue at our Atlanta clinic.',
+            leftHeading: 'Evaluations & Support',
+            leftItems: [
+              'Medical weight loss guidance and check-ins',
+              'Sleep apnea evaluations',
+              'Fatigue and daytime sleepiness evaluations',
+              'Review of health history and relevant labs',
+            ],
+            rightHeading: 'Appointment Details',
+            rightItems: [
+              'By appointment Mon–Thu, 10:00 AM – 5:00 PM',
+              'Same-day appointments when open slots remain',
+              'Individualized follow-up and care adjustments',
+              'Call 404-806-8181 for scheduling',
+            ],
+            crossLinks: [
+              { route: 'chronic-care', label: 'Chronic Condition Care' },
+              { route: 'primary-care', label: 'Primary Care & Annual Check-Ups' },
+              { route: 'contact', label: 'Book Weight or Sleep Visit' },
+            ],
+          }),
+
+        'rapid-testing': () =>
+          renderServicePage({
+            route: 'rapid-testing',
+            breadcrumb: 'Rapid Diagnostic Testing',
+            badge: 'Rapid Testing',
+            h1: 'Rapid Diagnostic Testing in Atlanta, GA',
+            intro:
+              'Airport Primary Care offers rapid strep, flu, COVID-19, and UTI testing during scheduled or same-day appointments in Atlanta, GA.',
+            leftHeading: 'Rapid Tests Offered',
+            leftItems: [
+              'Rapid strep testing',
+              'Rapid flu testing',
+              'Rapid COVID-19 testing',
+              'UTI testing',
+            ],
+            rightHeading: 'Same-Day & Clinic Hours',
+            rightItems: [
+              'Clinic hours: Mon–Thu, 10:00 AM – 5:00 PM (by appointment)',
+              'Same-day appointments when open slots remain',
+              'Call 404-806-8181 to check availability',
+              'Call 911 immediately for emergencies',
+            ],
+            crossLinks: [
+              { route: 'primary-care', label: 'Primary Care & Annual Check-Ups' },
+              { route: 'contact', label: 'Request Testing Appointment' },
+            ],
+          }),
+
+        'dr-daya': () => `
+          <div class="container section-pad">
+            ${renderBreadcrumbs([
+              { label: 'Home', route: 'home' },
+              { label: 'Dr. Shashikant A. Daya, MD', route: 'dr-daya' },
+            ])}
+
+            <div class="detail-layout">
+              <div class="media-stack">
+                ${renderEditableDoctorSlot()}
+                ${renderEditableBuildingSlot()}
+              </div>
+
+              <article class="panel-box">
+                <span class="service-tag">Physician Profile</span>
+                <h1 class="hero-h1" style="margin-top:12px;">Dr. Shashikant A. Daya, MD</h1>
+                <p style="margin:0 0 16px; font-size:14px; font-weight:700; color:var(--brown-secondary);">
+                  ${CLINIC_CONFIG.clinicName} • ${CLINIC_CONFIG.streetAddress}
+                </p>
+                <p class="hero-lead">
+                  Dr. Shashikant A. Daya, MD serves patients at Airport Primary Care LLC in Atlanta, GA, offering primary care and annual check-ups, preventive care, USCIS Form I-693 green card immigration medical exams, chronic condition care (diabetes, high blood pressure, thyroid) with in-house labs, medical weight loss and sleep health evaluations, and rapid diagnostic testing.
+                </p>
+
+                <div class="two-col-sub">
+                  <div class="sub-surface">
+                    <h2 style="margin:0 0 10px; font-size:17px; font-weight:800;">Clinical Focus</h2>
+                    <ul class="service-list" style="margin-top:0;">
+                      <li>Primary care &amp; annual check-ups</li>
+                      <li>Preventive care &amp; screenings</li>
+                      <li>Green card / USCIS Form I-693 exams</li>
+                      <li>Diabetes, hypertension &amp; thyroid care</li>
+                      <li>Medical weight loss &amp; sleep evaluations</li>
+                      <li>Rapid strep, flu, COVID-19 &amp; UTI testing</li>
+                    </ul>
+                  </div>
+                  <div class="sub-surface-sand">
+                    <h2 style="margin:0 0 10px; font-size:17px; font-weight:800;">Clinic Schedule</h2>
+                    <p style="margin:0 0 10px; font-size:13.5px; color:var(--text-muted);">
+                      <strong>Hours:</strong> ${CLINIC_CONFIG.hoursLabel}
+                    </p>
+                    <p style="margin:0 0 10px; font-size:13.5px; color:var(--text-muted);">
+                      <strong>Same-Day Visits:</strong> ${CLINIC_CONFIG.sameDayNote}
+                    </p>
+                    <p style="margin:0; font-size:13.5px;">
+                      <strong>Phone:</strong> <a href="${CLINIC_CONFIG.phoneHref}" class="text-link-cta">${CLINIC_CONFIG.phoneDisplay}</a>
+                    </p>
+                  </div>
+                </div>
+
+                <div class="hero-cta-row" style="margin-top:24px;">
+                  <a href="#contact" data-route="contact" class="route-link btn-focal btn-focal-lg">
+                    Book an Appointment
+                  </a>
+                  <a href="#immigration-exams" data-route="immigration-exams" class="route-link btn-secondary-outline">
+                    Form I-693 Exam Info →
+                  </a>
+                </div>
+              </article>
+            </div>
+
+            ${renderRelatedServices('home')}
+          </div>
+        `,
+
+        contact: () => `
+          <div class="container section-pad">
+            ${renderBreadcrumbs([
+              { label: 'Home', route: 'home' },
+              { label: 'Contact Us', route: 'contact' },
+            ])}
+
+            <div class="section-kicker">Appointments &amp; Inquiries</div>
+            <h1 class="hero-h1" style="margin-top:6px;">Contact Airport Primary Care</h1>
+            <p class="hero-lead" style="max-width:780px;">
+              ${CLINIC_CONFIG.hoursLabel} at <strong>${CLINIC_CONFIG.streetAddress}</strong>. ${CLINIC_CONFIG.sameDayNote}
+            </p>
+
+            <div class="detail-layout" style="margin-top:28px;">
+              <div class="media-stack">
+                <div class="panel-box" style="padding:24px;">
+                  <h2 style="margin:0 0 12px; font-size:19px; font-weight:800;">Clinic Contact Details</h2>
+                  <p style="margin:0 0 10px; font-size:14px;">
+                    <strong>Address:</strong><br />${CLINIC_CONFIG.streetAddress}
+                  </p>
+                  <p style="margin:0 0 10px; font-size:14px;">
+                    <strong>Phone:</strong><br />
+                    <a href="${CLINIC_CONFIG.phoneHref}" class="text-link-cta" style="font-size:16px;">${CLINIC_CONFIG.phoneDisplay}</a>
+                  </p>
+                  <p style="margin:0; font-size:14px;">
+                    <strong>Hours:</strong><br />${CLINIC_CONFIG.hoursLabel}<br />
+                    <span style="font-size:12.5px; color:var(--text-muted);">${CLINIC_CONFIG.sameDayNote}</span>
+                  </p>
+
+                  <div class="emergency-note">
+                    Medical Emergency? Call 911 immediately. Do not use web forms for urgent or life-threatening symptoms.
+                  </div>
+
+                  <div class="directions-box">
+                    <label for="directions-origin" style="display:block; font-size:12.5px; font-weight:700; color:var(--brown-primary);">
+                      Directions Link Helper (Enter Starting Address / ZIP)
+                    </label>
+                    <div class="directions-row">
+                      <input
+                        id="directions-origin"
+                        type="text"
+                        class="input-field"
+                        placeholder="e.g., 30354 or starting location"
+                      />
+                      <button type="button" id="directions-go-btn" class="btn-secondary-outline" style="padding:10px 14px; font-size:13px;">
+                        Directions
+                      </button>
+                    </div>
+                    <div id="directions-result" style="display:none; margin-top:8px; font-size:12.5px; color:var(--brown-primary);"></div>
+                  </div>
+                </div>
+
+                ${renderEditableBuildingSlot()}
+              </div>
+
+              <!-- Jotform Appointment Form Container -->
+              <div class="panel-box" style="padding:24px;">
+                <div class="section-kicker">Appointment Request Form</div>
+                <h2 style="margin:4px 0 8px; font-size:21px; font-weight:800;">Book an Appointment</h2>
+               <!--<p style="margin:0; font-size:13px; color:var(--text-muted);">
+                  Complete the embedded appointment form below. To change the form URL later, update <code>CLINIC_CONFIG.jotformUrl</code> or the iframe <code>src</code> attribute.
+                </p> -->
+
+                <div class="jotform-wrapper">
+                  <iframe
+                    id="JotFormIFrame-263281327833055"
+                    title="Airport Primary Care Appointment Form"
+                    allowtransparency="true"
+                    allow="geolocation; microphone; camera; fullscreen; payment"
+                    src="https://form.jotform.com/263281327833055"
+                    frameborder="0"
+                    style="min-width:100%;max-width:100%;height:539px;border:none;"
+                    scrolling="no"
+                  >
+                  </iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        `,
+
+        policies: () => `
+          <div class="container section-pad" style="max-width:920px;">
+            ${renderBreadcrumbs([
+              { label: 'Home', route: 'home' },
+              { label: 'Policies & Notices', route: 'policies' },
+            ])}
+
+            <div class="section-kicker">United States Healthcare &amp; Website Policies</div>
+            <h1 class="hero-h1" style="margin-top:6px;">Policies &amp; Legal Notices</h1>
+            <p class="hero-lead">
+              ${CLINIC_CONFIG.clinicName} • ${CLINIC_CONFIG.streetAddress} • Phone: ${CLINIC_CONFIG.phoneDisplay}. Please review these notices with legal or compliance counsel prior to final production launch.
+            </p>
+
+            <div class="policy-nav-pills" style="margin-top:20px;">
+              <a href="#policy-privacy" class="policy-pill">Privacy Policy</a>
+              <a href="#policy-hipaa" class="policy-pill">HIPAA Notice</a>
+              <a href="#policy-terms" class="policy-pill">Terms of Use</a>
+              <a href="#policy-nondiscrimination" class="policy-pill">Non-Discrimination &amp; Accessibility</a>
+              <a href="#policy-appointments" class="policy-pill">Appointment Policy</a>
+            </div>
+
+            <section id="policy-privacy" class="policy-card">
+              <h2>1. Website Privacy Policy</h2>
+              <p>
+                This Website Privacy Policy explains how Airport Primary Care LLC handles information when you visit this site. Basic technical data (such as browser type, device information, and page requests) may be collected to support security, reliability, and usability. Information submitted through appointment forms or phone calls is used to respond to inquiries or schedule care; avoid entering sensitive medical information into unencrypted web fields unless a HIPAA-compliant form is active.
+              </p>
+            </section>
+
+            <section id="policy-hipaa" class="policy-card">
+              <h2>2. HIPAA Notice of Privacy Practices</h2>
+              <p>
+                In accordance with the Health Insurance Portability and Accountability Act (HIPAA), protected health information (PHI) created or maintained by Airport Primary Care LLC for treatment, payment, and healthcare operations is protected under federal and Georgia law. Patients have rights to request access to or copies of medical records, request amendments or certain restrictions, receive an accounting of applicable disclosures, and submit privacy complaints without retaliation.
+              </p>
+            </section>
+
+            <section id="policy-terms" class="policy-card">
+              <h2>3. Terms of Use &amp; Medical Disclaimer</h2>
+              <p>
+                Information on this website is provided for general informational purposes only and does not create a physician-patient relationship or substitute for an in-person evaluation by a licensed clinician. Content does not constitute medical, legal, or immigration advice. If you have a medical emergency, call 911 immediately.
+              </p>
+            </section>
+
+            <section id="policy-nondiscrimination" class="policy-card">
+              <h2>4. Non-Discrimination &amp; Accessibility Notice</h2>
+              <p>
+                Airport Primary Care LLC complies with applicable federal civil rights laws and does not discriminate on the basis of race, color, national origin, age, disability, or sex. If you need assistance accessing site information or scheduling a visit, please call ${CLINIC_CONFIG.phoneDisplay}.
+              </p>
+            </section>
+
+            <section id="policy-appointments" class="policy-card">
+              <h2>5. Appointment &amp; Cancellation Policy</h2>
+              <p>
+                Airport Primary Care LLC sees patients by appointment Monday through Thursday from 10:00 AM to 5:00 PM at ${CLINIC_CONFIG.streetAddress}. Same-day appointments may be available when open slots remain. Please call ${CLINIC_CONFIG.phoneDisplay} as early as possible if you need to reschedule or cancel.
+              </p>
+            </section>
+          </div>
+        `,
+      };
+
+      // Router & UI Logic
+      const viewRoot = document.getElementById('view-root');
+      const dropdownBtn = document.getElementById('services-dropdown-btn');
+      const dropdownMenu = document.getElementById('services-dropdown-menu');
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileDrawer = document.getElementById('mobile-nav-drawer');
+
+      const SERVICE_ROUTES = [
+        'primary-care',
+        'preventive-care',
+        'immigration-exams',
+        'chronic-care',
+        'weight-sleep',
+        'rapid-testing',
+      ];
+
+      function resolveRoute(hashOrRoute) {
+        const key = String(hashOrRoute || '').replace(/^#/, '').trim().toLowerCase();
+        return Object.prototype.hasOwnProperty.call(VIEWS, key) ? key : 'home';
+      }
+
+      function closeDropdown() {
+        if (dropdownMenu && dropdownBtn) {
+          dropdownMenu.classList.remove('is-open');
+          dropdownBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      function closeMobileDrawer() {
+        if (mobileDrawer && mobileBtn) {
+          mobileDrawer.classList.remove('is-open');
+          mobileBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      function updateActiveNav(activeRoute) {
+        document.querySelectorAll('.desktop-nav .nav-link').forEach((link) => {
+          const target = link.getAttribute('data-nav-route');
+          link.classList.toggle('is-active', target === activeRoute);
+        });
+        if (dropdownBtn) {
+          dropdownBtn.classList.toggle('is-active', SERVICE_ROUTES.includes(activeRoute));
+        }
+      }
+
+      function bindContactHelpers() {
+        const goBtn = document.getElementById('directions-go-btn');
+        const originInput = document.getElementById('directions-origin');
+        const resultBox = document.getElementById('directions-result');
+
+        if (goBtn && originInput && resultBox) {
+          goBtn.addEventListener('click', () => {
+            const origin = originInput.value.trim();
+            const dest = encodeURIComponent(CLINIC_CONFIG.streetAddress);
+            const url = origin
+              ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(origin)}&destination=${dest}`
+              : CLINIC_CONFIG.googleMapsSearchUrl;
+            resultBox.style.display = 'block';
+            resultBox.innerHTML = `Destination: <strong>${CLINIC_CONFIG.streetAddress}</strong> — <a href="${url}" target="_blank" rel="noopener noreferrer" class="text-link-cta">Open Directions ↗</a>`;
+          });
+        }
+
+        // Apply CLINIC_CONFIG.jotformUrl if customized from default
+        const frame = document.getElementById('JotFormIFrame-263281327833055');
+        if (frame && CLINIC_CONFIG.jotformUrl && frame.src !== CLINIC_CONFIG.jotformUrl) {
+          frame.src = CLINIC_CONFIG.jotformUrl;
+        }
+
+        // Safely re-run Jotform embed handler when Contact view is rendered
+        if (typeof window.jotformEmbedHandler === 'function') {
+          try {
+            window.jotformEmbedHandler("iframe[id='JotFormIFrame-263281327833055']", "https://form.jotform.com/");
+          } catch (err) {
+            // Ignore cross-origin frame restrictions in sandboxed previews
+          }
+        }
+      }
+
+      function navigate(route, scrollTarget = '') {
+        const targetRoute = resolveRoute(route);
+        if (!viewRoot) return;
+
+        viewRoot.innerHTML = VIEWS[targetRoute]();
+        const nextHash = `#${targetRoute}`;
+        if (window.location.hash !== nextHash) {
+          history.pushState({ route: targetRoute }, '', nextHash);
+        }
+
+        const heading = viewRoot.querySelector('h1');
+        document.title =
+          targetRoute === 'home'
+            ? 'Airport Primary Care | Dr. Shashikant A. Daya, MD — Atlanta, GA'
+            : `${heading ? heading.textContent.trim() : 'Airport Primary Care'} | Airport Primary Care`;
+
+        updateActiveNav(targetRoute);
+        closeDropdown();
+        closeMobileDrawer();
+
+        if (targetRoute === 'contact') {
+          bindContactHelpers();
+        }
+
+        if (scrollTarget) {
+          setTimeout(() => {
+            const el = document.getElementById(scrollTarget);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }, 30);
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      if (dropdownBtn && dropdownMenu) {
+        dropdownBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          const open = !dropdownMenu.classList.contains('is-open');
+          dropdownMenu.classList.toggle('is-open', open);
+          dropdownBtn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          const open = !mobileDrawer.classList.contains('is-open');
+          mobileDrawer.classList.toggle('is-open', open);
+          mobileBtn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      document.addEventListener('click', (e) => {
+        const wrap = document.getElementById('services-dropdown-wrap');
+        if (wrap && !wrap.contains(e.target)) {
+          closeDropdown();
+        }
+
+        const link = e.target.closest('.route-link');
+        if (link) {
+          const route = link.getAttribute('data-route');
+          if (route) {
+            e.preventDefault();
+            navigate(route, link.getAttribute('data-scroll-target') || '');
+          }
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeDropdown();
+          closeMobileDrawer();
+        }
+      });
+
+      window.addEventListener('hashchange', () => {
+        navigate(resolveRoute(window.location.hash));
+      });
+
+      navigate(resolveRoute(window.location.hash));
+    })();
+  </script>
+
+  <!-- Jotform Embed Handler Script -->
+  <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+  <script>
+    (function () {
+      try {
+        if (typeof window.jotformEmbedHandler === 'function') {
+          window.jotformEmbedHandler("iframe[id='JotFormIFrame-263281327833055']", "https://form.jotform.com/");
+        }
+      } catch (err) {
+        // Ignore cross-origin frame restrictions in sandboxed previews
+      }
+    })();
+  </script>
+</body>
+</html>
